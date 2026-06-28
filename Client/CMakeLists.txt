@@ -12,6 +12,9 @@ find_package(Qt${QT_VERSION_MAJOR}
         Core
         Gui
         Widgets
+        Network
+        Charts
+        Sql
 )
 qt_standard_project_setup()
 
@@ -21,6 +24,8 @@ set(PROJECT_SOURCES
     Client.h
     Client.cpp
     Client.rc
+    Modbus.h
+    Modbus.cpp
 )
 
 qt_add_executable(${PROJECT_NAME} ${PROJECT_SOURCES})
@@ -35,5 +40,8 @@ target_link_libraries(${PROJECT_NAME}
         Qt::Core
         Qt::Gui
         Qt::Widgets
+        Qt::Network
+        Qt::Charts
+        Qt::Sql
 )
 
